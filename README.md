@@ -25,19 +25,18 @@ See the [Julia installation instructions](Day-1a_Quick-introduction-to-Julia/REA
 
 ## Schedule
 
-All times are Eastern Standard Time (EST). Traffic congestion and Mobility-induced networks share the Friday afternoon slot.
+All times are Eastern Standard Time (EST). The Friday afternoon session has two 45-minute parts.
 
 | Day | Slot | Topic | Lecturers |
 | --- | --- | --- | --- |
-| 1 (Tuesday, January 19, 2027) | 11:00–12:30 | [Quick introduction to Julia](Day-1a_Quick-introduction-to-Julia/README.md) | Łukasz Kraiński |
-| 1 (Tuesday, January 19, 2027) | 13:00–14:30 | [Parallel processing data with Julia](Day-1b_Parallel-processing-data-with-Julia/README.md) | Julian Samaroo |
-| 2 (Wednesday, January 20, 2027) | 11:00–12:30 | [Mining complex networks](Day-2a_Mining-complex-networks/README.md) | Paweł Prałat |
-| 2 (Wednesday, January 20, 2027) | 13:00–14:30 | [Quantitative economics model using agent-based approach on top of network/graph environment](Day-2b_Quantitative-economics-model-using-agent-based-approach/README.md) | Łukasz Kraiński |
-| 3 (Thursday, January 21, 2027) | 11:00–12:30 | [Queue simulation](Day-3a_Queue-simulation/README.md) | Bartek Wiśnicki |
-| 3 (Thursday, January 21, 2027) | 13:00–14:30 | [Panel data models](Day-3b_Panel-data-models/README.md) | Bartosz Witkowski, Łukasz Kraiński |
-| 4 (Friday, January 22, 2027) | 11:00–12:30 | [Numerical methods and cryptocurrency trading](Day-4a_Numerical-methods-and-cryptocurrency-trading/README.md) | Michał Bernardelli |
-| 4 (Friday, January 22, 2027) | 13:00–14:30 | [Traffic congestion](Day-4b_Traffic-congestion/README.md) | Adam Kasiński |
-| 4 (Friday, January 22, 2027) | 13:00–14:30 | [Mobility-induced networks](Day-4b_Mobility-induced-networks/README.md) | Nykyta Polituchyi |
+| **Day 1 (Tuesday, Jan 19, 2027)** | 11:00–12:30 | [Quick introduction to Julia](Day-1a_Quick-introduction-to-Julia/README.md) | Łukasz Kraiński |
+| | 13:00–14:30 | [Parallel processing data with Julia](Day-1b_Parallel-processing-data-with-Julia/README.md) | Julian Samaroo |
+| **Day 2 (Wednesday, Jan 20, 2027)** | 11:00–12:30 | [Mining complex networks](Day-2a_Mining-complex-networks/README.md) | Paweł Prałat |
+| | 13:00–14:30 | [Quantitative economics model using agent-based approach on top of network/graph environment](Day-2b_Quantitative-economics-model-using-agent-based-approach/README.md) | Łukasz Kraiński |
+| **Day 3 (Thursday, Jan 21, 2027)** | 11:00–12:30 | [Queue simulation](Day-3a_Queue-simulation/README.md) | Bartek Wiśnicki |
+| | 13:00–14:30 | [Panel data models](Day-3b_Panel-data-models/README.md) | Bartosz Witkowski, Łukasz Kraiński |
+| **Day 4 (Friday, Jan 22, 2027)** | 11:00–12:30 | [Numerical methods and cryptocurrency trading](Day-4a_Numerical-methods-and-cryptocurrency-trading/README.md) | Michał Bernardelli |
+| | 13:00–14:30 | [Part 1 – Traffic congestion](Day-4b_part1_Traffic-congestion/README.md), [Part 2 – Mobility-induced networks](Day-4b_part2_Mobility-induced-networks/README.md) | Adam Kasiński, Nykyta Polituchyi |
 
 
 
