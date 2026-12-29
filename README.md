@@ -25,7 +25,7 @@ See the [Julia installation instructions](Day-1a_Quick-introduction-to-Julia/REA
 
 ## Schedule
 
-All times are Eastern Standard Time (EST). The Friday afternoon session has two 45-minute parts.
+All times are Eastern Standard Time (EST).
 
 | Day | Slot | Topic | Lecturers |
 | --- | --- | --- | --- |
