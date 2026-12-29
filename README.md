@@ -36,7 +36,7 @@ All times are Eastern Standard Time (EST). The Friday afternoon session has two 
 | **Day 3 (Thursday, Jan 21, 2027)** | 11:00–12:30 | [Queue simulation](Day-3a_Queue-simulation/README.md) | Bartek Wiśnicki |
 | | 13:00–14:30 | [Panel data models](Day-3b_Panel-data-models/README.md) | Bartosz Witkowski, Łukasz Kraiński |
 | **Day 4 (Friday, Jan 22, 2027)** | 11:00–12:30 | [Numerical methods and cryptocurrency trading](Day-4a_Numerical-methods-and-cryptocurrency-trading/README.md) | Michał Bernardelli |
-| | 13:00–14:30 | [Part 1 – Traffic congestion](Day-4b_part1_Traffic-congestion/README.md), [Part 2 – Mobility-induced networks](Day-4b_part2_Mobility-induced-networks/README.md) | Adam Kasiński, Nykyta Polituchyi |
+| | 13:00–14:30 | [Part 1 – Traffic congestion](Day-4b_part1_Traffic-congestion/README.md)<br>[Part 2 – Mobility-induced networks](Day-4b_part2_Mobility-induced-networks/README.md) | Adam Kasiński, Nykyta Polituchyi |
 
 
 
